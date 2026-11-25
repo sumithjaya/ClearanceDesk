@@ -1,0 +1,3 @@
+description,hsCode,origin,procedure,packages,packageType,grossMass,netMass,quantity,unit,invoiceFob,unitPrice
+"TEST Cotton fabric, woven",52081100,CN,4000,5,CT,400,380,100,PCS,1250,12.50
+TEST Cotton shirts,62046200,CN,4000,5,CT,600,580,50,PCS,2250,45.00

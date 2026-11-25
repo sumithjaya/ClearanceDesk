@@ -1,0 +1,132 @@
+.freight-login {
+  --login-navy: #0e2053;
+  --login-muted: #40557f;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  place-items: center;
+  min-height: 100vh;
+  min-height: 100svh;
+  padding: clamp(24px, 5.2vh, 68px) 16px;
+  color: var(--login-navy);
+  background: #6f89ec url("/login/freight-terminal.webp") center center / cover no-repeat;
+}
+
+.freight-card {
+  width: min(100%, clamp(500px, 42.25vw, 706px));
+  min-width: 0;
+  padding: clamp(34px, 3.1vw, 50px) clamp(37px, 4.6vw, 77px) clamp(28px, 2.9vw, 49px);
+  border: 1px solid rgb(255 255 255 / 84%);
+  border-radius: clamp(24px, 3vw, 47px);
+  background: linear-gradient(146deg, rgb(255 255 255 / 96%), rgb(247 249 255 / 94%) 50%, rgb(232 236 255 / 94%));
+  backdrop-filter: blur(9px);
+  box-shadow: 0 22px 58px rgb(18 34 107 / 22%);
+}
+
+.freight-brand {
+  display: flex;
+  width: fit-content;
+  max-width: 100%;
+  margin: 0 auto;
+  align-items: center;
+  gap: clamp(10px, 1vw, 17px);
+}
+
+.freight-brand img { display: block; width: clamp(76px, 8vw, 134px); height: auto; }
+.freight-wordmark { padding-left: clamp(10px, 1vw, 17px); border-left: 1px solid #b4c0d9; white-space: nowrap; }
+.freight-wordmark div { font-size: clamp(27px, 2.65vw, 45px); font-weight: 800; letter-spacing: -.062em; line-height: 1.12; }
+.freight-wordmark span { color: #0868f5; }
+.freight-wordmark p {
+  margin-top: 6px;
+  color: var(--login-muted);
+  font-size: clamp(10px, 1.04vw, 17px);
+  font-weight: 750;
+  letter-spacing: .23em;
+  text-transform: uppercase;
+}
+
+.freight-heading { margin: clamp(28px, 2.6vw, 44px) 0 clamp(24px, 2vw, 34px); text-align: center; }
+.freight-heading h1 { font-size: clamp(24px, 2.17vw, 37px); font-weight: 800; letter-spacing: -.043em; line-height: 1.15; }
+.freight-heading p { margin-top: 8px; color: var(--login-muted); font-size: clamp(15px, 1.22vw, 21px); font-weight: 500; }
+.freight-form { display: grid; gap: clamp(11px, .96vw, 16px); }
+
+.freight-input {
+  position: relative;
+  display: block;
+  color: var(--login-muted);
+}
+
+.freight-input svg { pointer-events: none; position: absolute; left: 17px; top: 50%; transform: translateY(-50%); width: 23px; height: 23px; }
+.freight-input input {
+  display: block;
+  height: clamp(48px, 3.6vw, 59px);
+  padding: 0 15px 0 52px;
+  background: rgb(255 255 255 / 60%);
+  border: 1.5px solid #cbd4ea;
+  border-radius: clamp(10px, 1vw, 17px);
+  color: var(--login-navy);
+  font-size: clamp(15px, 1.16vw, 19px);
+  font-weight: 550;
+}
+.freight-input input::placeholder { color: var(--login-muted); opacity: 1; }
+.freight-input input:disabled { background: rgb(244 247 255 / 78%); }
+.freight-input input:disabled::placeholder { color: #63759a; }
+
+.freight-options { display: flex; align-items: center; justify-content: space-between; gap: 8px; min-height: 26px; color: var(--login-muted); }
+.freight-options p, .freight-options button { font-size: clamp(13px, 1.02vw, 17px); }
+.freight-options button { padding: 3px 0; border: 0; color: #064fca; background: none; font-weight: 650; }
+.freight-options button:hover { text-decoration: underline; }
+.freight-notice { color: var(--login-muted); font-size: 13px; }
+.freight-submit {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 11px;
+  width: 100%;
+  min-height: clamp(51px, 3.7vw, 62px);
+  margin-top: 6px;
+  border: 0;
+  border-radius: clamp(11px, 1.1vw, 18px);
+  background: linear-gradient(112deg, #0078d8, #0756cd 43%, #1538a4 82%, #092c8d);
+  color: #fff;
+  font-size: clamp(17px, 1.4vw, 24px);
+  font-weight: 700;
+  letter-spacing: -.02em;
+  box-shadow: 0 10px 24px rgb(18 81 185 / 19%);
+}
+.freight-submit:hover:not(:disabled) { filter: brightness(.94); }
+
+.freight-help {
+  margin-top: clamp(23px, 2.1vw, 35px);
+  padding-top: 17px;
+  border-top: 1px solid #c6d1e9;
+  color: var(--login-muted);
+  text-align: center;
+  font-size: clamp(13px, .98vw, 16px);
+}
+.freight-features {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: clamp(24px, 2.4vw, 40px) 0 0;
+  padding: 0;
+  color: var(--login-muted);
+  list-style: none;
+  row-gap: 10px;
+}
+.freight-features li { display: flex; align-items: center; gap: 7px; padding: 0 clamp(6px, .9vw, 15px); font-size: clamp(11px, .96vw, 16px); font-weight: 550; white-space: nowrap; }
+.freight-features li + li { border-left: 1px solid #b7c5e2; }
+.freight-features svg { width: clamp(17px, 1.45vw, 24px); height: clamp(17px, 1.45vw, 24px); flex: none; }
+.login-sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+
+@media (max-width: 600px) {
+  .freight-login { background-position: 34% center; }
+  .freight-card { padding-inline: clamp(18px, 5.5vw, 32px); }
+  .freight-brand img { width: clamp(57px, 16vw, 86px); }
+  .freight-wordmark div { font-size: clamp(23px, 6.4vw, 35px); }
+  .freight-wordmark p { letter-spacing: .15em; }
+}
+
+@media (max-width: 435px) {
+  .freight-features { flex-wrap: wrap; }
+  .freight-features li + li { border-left: 0; }
+}

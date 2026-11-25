@@ -1,0 +1,12 @@
+node_modules/
+.next/
+.env
+.env.local
+.env.production
+next-env.d.ts
+*.tsbuildinfo
+uploads/
+.backups/
+.local-postgres/
+.local-postgres*.log
+*.credentials.txt

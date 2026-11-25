@@ -1,0 +1,10 @@
+node_modules
+.next
+.git
+.env
+.env.*
+.local-postgres*
+uploads
+.backups
+*.tsbuildinfo
+*.credentials.txt

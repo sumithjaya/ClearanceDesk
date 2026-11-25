@@ -1,0 +1,18 @@
+INSERT INTO accounts (code, name, class) VALUES
+  ('1000', 'Cash on Hand', 'asset'),
+  ('1010', 'Bank', 'asset'),
+  ('1020', 'Petty Cash', 'asset'),
+  ('1100', 'Accounts Receivable', 'asset'),
+  ('1150', 'Supplier Advances', 'asset'),
+  ('1160', 'Staff Advances', 'asset'),
+  ('2000', 'Accounts Payable', 'liability'),
+  ('2100', 'Client Advances', 'liability'),
+  ('2200', 'Payroll Payable', 'liability'),
+  ('2210', 'Payroll Deductions Payable', 'liability'),
+  ('3000', 'Opening Equity', 'equity'),
+  ('4000', 'Clearance Revenue', 'income'),
+  ('4900', 'Other Income', 'income'),
+  ('5000', 'Direct Job Costs', 'expense'),
+  ('5100', 'Transport Expenses', 'expense'),
+  ('5200', 'Operating Expenses', 'expense'),
+  ('5300', 'Payroll Expenses', 'expense');
