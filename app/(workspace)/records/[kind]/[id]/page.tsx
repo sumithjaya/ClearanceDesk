@@ -132,6 +132,8 @@ export default async function RecordDetail({ params, searchParams }: {
           {kind !== "job" && kind !== "leave" && <div><dt>Amount</dt><dd>{formatMoney(entry.amount)}</dd></div>}
           {entry.details.additionalCost !== undefined && <><div><dt>Base amount</dt><dd>{formatMoney(entry.details.baseAmount ?? entry.amount)}</dd></div><div><dt>Additional cost</dt><dd>{formatMoney(entry.details.additionalCost)}</dd></div></>}
           {entry.due_on && <div><dt>Due date</dt><dd>{entry.due_on}</dd></div>}
+          {kind === "bill" && <div><dt>Payment status</dt><dd><Badge value={invoicePaymentStatus(entry,balance)} /></dd></div>}
+          {kind === "bill" && balance !== undefined && <div><dt>Paid</dt><dd>{formatMoney(BigInt(entry.amount)-BigInt(balance))}</dd></div>}
           {balance && <div><dt>Outstanding</dt><dd>{formatMoney(balance)}</dd></div>}
           {kind === "job" && <>
             <div><dt>Shipment reference</dt><dd>{entry.details.shipment || "—"}</dd></div>

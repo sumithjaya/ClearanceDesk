@@ -24,7 +24,7 @@ export function RecordsTable({ rows, showBalance = false }: { rows: EntryRow[]; 
       <td><Link className="record-link" href={`/records/${record.kind}/${record.id}`}>{documentNumber(record)}</Link></td>
       <td><strong>{record.title}</strong><small>{record.subtype || kinds[record.kind].label}</small>{record.job_number && record.job_id && <small><Link href={`/records/job/${record.job_id}`}>{record.job_number}</Link></small>}</td>
       <td>{record.party_name || record.employee_name || "—"}</td><td>{record.entry_date}</td>
-      <td><Badge value={record.status} /> {record.kind === "invoice" && <Badge value={invoicePaymentStatus(record, record.balance)} />} {record.kind === "job" && <Badge value={record.progress} />}</td>
+      <td><Badge value={record.status} /> {["invoice", "bill"].includes(record.kind) && <Badge value={invoicePaymentStatus(record, record.balance ?? undefined)} />} {record.kind === "job" && <Badge value={record.progress} />}</td>
       <td className="money">{record.kind === "job" || record.kind === "leave" ? "—" : formatMoney(showBalance ? record.balance ?? 0 : record.amount)}</td>
     </tr>) : <tr><td className="empty" colSpan={6}>No matching records.</td></tr>}</tbody>
   </table></div>;

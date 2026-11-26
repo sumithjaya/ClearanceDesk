@@ -18,7 +18,7 @@ export async function PettyCash({ member }: {member:Member}) {
     <PageHeader title="Petty Cash" action={<Link className="button primary" href="/records/petty_cash/new">New Petty Cash Voucher</Link>} />
     <div className="metrics"><div className="metric"><span>Petty cash fund · Posted balance</span><strong>{formatMoney(balance.rows[0].balance)}</strong></div></div>
     <div className="actions"><Link className="button" href="/records/petty_cash">Voucher Register</Link>
-      <Link className="button" href="/records/voucher/new">Create Replenishment</Link>
+      <Link className="button" href="/records/voucher/new?subtype=Petty%20Cash%20Replenishment">Create Replenishment</Link>
       <Link className="button" href="/accounts/ledger">General Ledger</Link></div>
     <section className="panel pagination"><h2>Record cash count</h2>
       <ActionForm action={saveCashCount}>

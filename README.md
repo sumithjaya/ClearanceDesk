@@ -43,7 +43,7 @@ For disaster recovery, first verify the backup. Stop application and reminder wr
 
 Run all twelve database and authentication regression checks with `npm run verify` (using `.env`) or `node --env-file=.env.local scripts/verify.mjs` in this Windows workspace. The runner reports each failure and exits unsuccessfully if any check fails. These tests use isolated schemas or rollback transactions; reminder email requests are intercepted locally.
 
-After `node node_modules/next/dist/bin/next build --webpack`, run `node --env-file=.env.local scripts/verify-production.mjs` for a local production check. It uses `admin.credentials.txt`, starts its own server on an available loopback port, verifies sign-in and 39 module pages, signs out its test session and stops that server. The development preview remains running. Update the local credential file if the administrator has changed its password.
+After `node node_modules/next/dist/bin/next build --webpack`, run `node --env-file=.env.local scripts/verify-production.mjs` for a local production check. It uses `admin.credentials.txt`, starts its own server on an available loopback port, verifies sign-in and 55 module pages, signs out its test session and stops that server. Existing preview processes remain untouched. Update the local credential file if the administrator has changed its password.
 
 TypeScript checks pass. Administrator password login, incorrect-password rejection and access to user administration have been tested against local PostgreSQL. The login layout has been checked at desktop and mobile widths.
 
@@ -94,7 +94,7 @@ Run `node --env-file=.env.local scripts/verify-demo.mjs` to verify all ten login
 
 ### Client/supplier creation and expense breakdowns
 
-Authorized finance users and administrators can use New Client / New Supplier in the sidebar, registers and relevant entry forms. Entry-form shortcuts open a new tab; after saving, use Refresh list to select the new party without clearing the entry.
+Authorized finance users and administrators can create clients and suppliers from their registers and relevant entry forms. The sidebar links to both registers. Entry-form shortcuts open a new tab; after saving, use Refresh list to select the new party without clearing the entry.
 
 Transport, supplier bills, petty cash, IOU settlements, and expense/reimbursement vouchers support base amount plus additional cost. The sum is the saved expense amount used by postings, advance limits and job invoice charges. Detail/print views retain the breakdown. Payment allocations and advances do not add extra expense amounts. Existing expenses use their previous amount as base with zero additional cost.
 
